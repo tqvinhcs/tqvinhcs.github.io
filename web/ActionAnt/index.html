@@ -71,7 +71,7 @@
   </div>
   <h3>Free training samples from unannotated video</h3>
   <figure class="lead-figure"><img src="images/unlabeled_data.png" alt="training samples from unannotated videos"><figcaption>Collecting extra-training samples from unannotated videos.</figcaption></figure>
-  <p>For an unlabeled training pair, the we sample two 32-frame clips about one second apart. The earlier clip is the anticipation input; the later clip is passed through the recognition model to produce a class prediction and feature map. On EPIC-KITCHENS, this produced <strong>26,391 unlabeled samples</strong>, alongside labeled examples roughly twice the original training set size.</p>
+  <p>For an unlabeled training pair, we sample two 32-frame clips about one second apart. The earlier clip is the anticipation input; the later clip is passed through the recognition model to produce a class prediction and feature map. On EPIC-KITCHENS, this produced <strong>26,391 unlabeled samples</strong>, alongside labeled examples roughly twice the original training set size.</p>
   <h3>Attentional feature distillation</h3>
   <p>The same object or action cue can appear in different places in the earlier and later clips. Direct, position-by-position feature matching may therefore penalize useful features simply because they moved.</p>
   <p>The proposed <strong>attentional pooling</strong> compares each feature with similar features across the other map, then matches pooled summaries. The loss is symmetric: it compares anticipation-to-recognition features and recognition-to-anticipation features.</p>
