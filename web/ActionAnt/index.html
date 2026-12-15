@@ -76,6 +76,13 @@
   <p>The same object or action cue can appear in different places in the earlier and later clips. Direct, position-by-position feature matching may therefore penalize useful features simply because they moved.</p>
   <p>The proposed <strong>attentional pooling</strong> compares each feature with similar features across the other map, then matches pooled summaries. The loss is symmetric: it compares anticipation-to-recognition features and recognition-to-anticipation features.</p>
   <figure class="lead-figure"><img src="images/attention_pool.png" alt="Attentional pooling compares semantically related features across shifted maps"><figcaption>Attentional pooling transfers feature content without requiring exact spatial alignment.</figcaption></figure>
+
+  <p>Example of the proposed <strong>attentional pooling</strong> for 1d case:</p>
+  <div class="examples">
+    <figure><img src="images/1d_distilled_features.png" alt="Original"><figcaption>Original feature maps A (top) and R (bottom)</figcaption></figure>
+    <figure><img src="images/1d_alignedA_features.png" alt="anticipation"><figcaption>The aligned feature maps on A</figcaption></figure>
+    <figure><img src="images/1d_alignedR_features.png" alt="recognition"><figcaption>The aligned feature maps on R</figcaption></figure>
+  </div>
 </section>
 
 <section id="examples">
